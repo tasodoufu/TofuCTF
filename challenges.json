@@ -646,5 +646,23 @@
   "command": "nc 127.0.0.1 31337",
   "download": "downloads/frame-tamale.tar.gz",
   "flagHash": "85e1c437b8b2fdeec5626a8e72857395e3ac23db030485b0d279bc34cc835aaf"
+},
+{
+  "id": "r10-rosti",
+  "number": 66,
+  "date": "2026-11-29",
+  "title": "R10 Rösti",
+  "subtitle": "ロスティの注文票が64バイトの欄を越えて読み込まれる。Linux x86-64のシステムコールでは第4引数がRCXではなくR10に渡る点を使い、openatとsendfileをつないで秘密の一皿を取り出そう。",
+  "description": "ロスティの注文票が64バイトの欄を越えて読み込まれる。Linux x86-64のシステムコールでは第4引数がRCXではなくR10に渡る点を使い、openatとsendfileをつないで秘密の一皿を取り出そう。",
+  "topic": "ret2syscall / Linux x86-64 syscall ABI / R10 fourth-argument control",
+  "level": 3,
+  "points": 75,
+  "arch": "amd64",
+  "mitigations": "NX / Full RELRO / No PIE",
+  "host": "127.0.0.1",
+  "port": 31337,
+  "command": "nc 127.0.0.1 31337",
+  "download": "downloads/r10-rosti.tar.gz",
+  "flagHash": "f0426d89fbab75dce16ec146924541186b54fced0f894e77743dfe7be5d7d684"
 }
 ]
