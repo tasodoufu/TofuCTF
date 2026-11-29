@@ -664,5 +664,22 @@
   "command": "nc 127.0.0.1 31337",
   "download": "downloads/r10-rosti.tar.gz",
   "flagHash": "f0426d89fbab75dce16ec146924541186b54fced0f894e77743dfe7be5d7d684"
+},
+{
+  "id": "xmm-xocolatl",
+  "number": 67,
+  "date": "2026-11-30",
+  "title": "XMM Xocolatl",
+  "description": "チョコレート飲料Xocolatlの注文票は保存された戻り先まであふれる。隠し配膳関数は整数レジスタではなくXMM0のdouble値を要求する。ROPでIEEE 754のビット列を転送し、秘密のレシピを開こう。",
+  "topic": "SysV AMD64 floating-point argument / XMM0 control / ROP",
+  "level": 3,
+  "points": 75,
+  "arch": "amd64",
+  "mitigations": "NX / Full RELRO / No PIE",
+  "host": "127.0.0.1",
+  "port": 31337,
+  "command": "nc 127.0.0.1 31337",
+  "download": "downloads/xmm-xocolatl.tar.gz",
+  "flagHash": "f6f8ec83e58e67fa31c045caf42c5c6e657b479b7a6f17c7a7e7081637631983"
 }
 ]
