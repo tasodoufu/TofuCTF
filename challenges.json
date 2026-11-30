@@ -682,4 +682,23 @@
   "download": "downloads/xmm-xocolatl.tar.gz",
   "flagHash": "f6f8ec83e58e67fa31c045caf42c5c6e657b479b7a6f17c7a7e7081637631983"
 }
+,
+  {
+    "id": "concat-congee",
+    "number": 68,
+    "date": "2026-12-01",
+    "title": "Concat Congee",
+    "subtitle": "二つのレシピメモは個別には上限内だが、固定長の注文票へ連結すると隣の承認欄まで届く。制御フローを書き換えずに、データだけで秘密の一杯を解放しよう。",
+    "description": "二つのレシピメモは個別には上限内だが、固定長の注文票へ連結すると隣の承認欄まで届く。制御フローを書き換えずに、データだけで秘密の一杯を解放しよう。",
+    "topic": "bounded input / strcat capacity miscalculation / intra-struct authorization overwrite / data-only attack",
+    "level": 2,
+    "points": 50,
+    "arch": "amd64",
+    "mitigations": "NX / Stack Canary / Full RELRO / No PIE",
+    "host": "127.0.0.1",
+    "port": 31337,
+    "command": "nc 127.0.0.1 31337",
+    "download": "downloads/concat-congee.tar.gz",
+    "flagHash": "5740f2e3f68e43f764de1513803241690c3935d72a1b32dc995c79b02d30e96a"
+  }
 ]
