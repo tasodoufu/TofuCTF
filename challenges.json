@@ -700,5 +700,23 @@
     "command": "nc 127.0.0.1 31337",
     "download": "downloads/concat-congee.tar.gz",
     "flagHash": "5740f2e3f68e43f764de1513803241690c3935d72a1b32dc995c79b02d30e96a"
+  },
+  {
+    "id": "high-bit-hummus",
+    "number": 69,
+    "date": "2026-12-02",
+    "title": "High-Bit Hummus",
+    "subtitle": "高位ビットを含む添字がsigned 8-bit値として負数に解釈され、上限だけの検査をすり抜ける。負の添字から構造体の境界を越えて承認バイトを書き換え、秘密のレシピを解放しよう。",
+    "description": "高位ビットを含む添字がsigned 8-bit値として負数に解釈され、上限だけの検査をすり抜ける。負の添字から構造体の境界を越えて承認バイトを書き換え、秘密のレシピを解放しよう。",
+    "topic": "signed 8-bit index decoding / missing lower-bound check / negative-index struct-field overwrite",
+    "level": 2,
+    "points": 50,
+    "arch": "amd64",
+    "mitigations": "NX / Stack Canary / Full RELRO / PIE / ASLR",
+    "host": "127.0.0.1",
+    "port": 31337,
+    "command": "nc 127.0.0.1 31337",
+    "download": "downloads/high-bit-hummus.tar.gz",
+    "flagHash": "d9f24de3cea1a8a9d23421bb39e6ba894cf78dc9691211c02d472890e93e14ec"
   }
 ]
