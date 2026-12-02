@@ -718,5 +718,23 @@
     "command": "nc 127.0.0.1 31337",
     "download": "downloads/high-bit-hummus.tar.gz",
     "flagHash": "d9f24de3cea1a8a9d23421bb39e6ba894cf78dc9691211c02d472890e93e14ec"
+  },
+  {
+    "id": "vm-bao",
+    "number": 70,
+    "date": "2026-12-03",
+    "title": "VM Bao",
+    "subtitle": "小さな独自VMのPUSH命令は、8個のオペランドを超える深さを一つだけ許してしまう。はみ出した値でHALT時のコールバックを差し替え、秘密の包子レシピを開こう。",
+    "description": "小さな独自VMのPUSH命令は、8個のオペランドを超える深さを一つだけ許してしまう。はみ出した値でHALT時のコールバックを差し替え、秘密の包子レシピを開こう。",
+    "topic": "custom bytecode VM / off-by-one operand-stack out-of-bounds write / halt-callback hijack",
+    "level": 3,
+    "points": 75,
+    "arch": "amd64",
+    "mitigations": "NX / Full RELRO / No PIE",
+    "host": "127.0.0.1",
+    "port": 31337,
+    "command": "nc 127.0.0.1 31337",
+    "download": "downloads/vm-bao.tar.gz",
+    "flagHash": "afeeda8ea1cfd265ef73dc6b14c68a50ca6629eaa161a7b5fd876679c0c0b5d7"
   }
 ]
