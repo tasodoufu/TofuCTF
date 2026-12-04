@@ -736,5 +736,23 @@
     "command": "nc 127.0.0.1 31337",
     "download": "downloads/vm-bao.tar.gz",
     "flagHash": "afeeda8ea1cfd265ef73dc6b14c68a50ca6629eaa161a7b5fd876679c0c0b5d7"
-  }
+  },
+{
+  "id": "sretzel",
+  "number": 71,
+  "date": "2026-12-05",
+  "title": "Sretzel",
+  "subtitle": "大きな構造体を返す秘密のレシピ関数には、SysV AMD64 ABIの隠し第1引数として書き込み先が渡される。ROPでRDIに有効な領域を用意し、スタック境界も整えて秘密のプレッツェルを呼び出そう。",
+  "description": "大きな構造体を返す秘密のレシピ関数には、SysV AMD64 ABIの隠し第1引数として書き込み先が渡される。ROPでRDIに有効な領域を用意し、スタック境界も整えて秘密のプレッツェルを呼び出そう。",
+  "topic": "SysV AMD64 structure return / hidden sret pointer / ROP / ABI stack alignment",
+  "level": 3,
+  "points": 75,
+  "arch": "amd64",
+  "mitigations": "NX / Full RELRO / No PIE / ASLR",
+  "host": "127.0.0.1",
+  "port": 31337,
+  "command": "nc 127.0.0.1 31337",
+  "download": "downloads/sretzel.tar.gz",
+  "flagHash": "b7aa6878b45c93da4c93d2a09f90f9404a11b95b3901e5fb52eb9a4f7c52d011"
+}
 ]
