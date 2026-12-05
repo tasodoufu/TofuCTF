@@ -755,4 +755,22 @@
   "download": "downloads/sretzel.tar.gz",
   "flagHash": "b7aa6878b45c93da4c93d2a09f90f9404a11b95b3901e5fb52eb9a4f7c52d011"
 }
+,
+{
+  "id": "memory-class-mochi",
+  "number": 72,
+  "date": "2026-12-06",
+  "title": "Memory-Class Mochi",
+  "description": "もちの注文窓口は64バイトの札に長い入力を読み込み、保存された戻り先を上書きできる。隠し配膳関数は24バイト構造体を値渡しで受け取るため、SysV AMD64 ABIでは引数がレジスタではなくスタックに置かれる。ROPチェーン内で構造体の位置とスタック境界を整えよう。",
+  "topic": "SysV AMD64 memory-class aggregate argument / stack-passed struct / ROP",
+  "level": 3,
+  "points": 75,
+  "arch": "amd64",
+  "mitigations": "NX / Full RELRO / No PIE",
+  "host": "127.0.0.1",
+  "port": 31337,
+  "command": "nc 127.0.0.1 31337",
+  "download": "downloads/memory-class-mochi.tar.gz",
+  "flagHash": "c101b22aa9256a3eb25c0a44ac89eb33283f93c8b5f95f1b4e7e9744595c151c"
+}
 ]
