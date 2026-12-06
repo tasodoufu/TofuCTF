@@ -772,5 +772,23 @@
   "command": "nc 127.0.0.1 31337",
   "download": "downloads/memory-class-mochi.tar.gz",
   "flagHash": "c101b22aa9256a3eb25c0a44ac89eb33283f93c8b5f95f1b4e7e9744595c151c"
+},
+{
+  "id": "long-double-latte",
+  "number": 73,
+  "date": "2026-12-07",
+  "title": "Long Double Latte",
+  "subtitle": "ラテの注文ゲートは、SysV AMD64 ABIでレジスタではなくスタック渡しになる80-bit long doubleを検査する。長すぎる注文票で戻り先を上書きし、スタック位置と拡張精度の引数表現をそろえて秘密のレシピを開こう。",
+  "description": "ラテの注文ゲートは、SysV AMD64 ABIでレジスタではなくスタック渡しになる80-bit long doubleを検査する。長すぎる注文票で戻り先を上書きし、スタック位置と拡張精度の引数表現をそろえて秘密のレシピを開こう。",
+  "topic": "SysV AMD64 x87 extended-precision long-double argument / stack-passed ROP parameter / stack alignment",
+  "level": 4,
+  "points": 100,
+  "arch": "amd64",
+  "mitigations": "NX / Full RELRO / No PIE",
+  "host": "127.0.0.1",
+  "port": 31337,
+  "command": "nc 127.0.0.1 31337",
+  "download": "downloads/long-double-latte.tar.gz",
+  "flagHash": "42ebc0a9060a03d9d4bc96fd62be458e25907f4b66e81f9b0b9a1d068417b44a"
 }
 ]
