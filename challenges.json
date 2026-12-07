@@ -790,5 +790,23 @@
   "command": "nc 127.0.0.1 31337",
   "download": "downloads/long-double-latte.tar.gz",
   "flagHash": "42ebc0a9060a03d9d4bc96fd62be458e25907f4b66e81f9b0b9a1d068417b44a"
+},
+{
+  "id": "dispatch-danish",
+  "number": 74,
+  "date": "2026-12-08",
+  "title": "Dispatch Danish",
+  "subtitle": "3つの選択肢しかない配膳表は、番号の上限を確かめず次の欄まで呼び出してしまう。隣のハンドラに何が置かれているか確かめ、秘密の一皿を注文しよう。",
+  "description": "3つの選択肢しかない配膳表は、番号の上限を確かめず次の欄まで呼び出してしまう。隣のハンドラに何が置かれているか確かめ、秘密の一皿を注文しよう。",
+  "topic": "out-of-bounds function-pointer dispatch / adjacent handler invocation",
+  "level": 2,
+  "points": 50,
+  "arch": "amd64",
+  "mitigations": "NX / Stack Canary / PIE / Full RELRO",
+  "host": "127.0.0.1",
+  "port": 31337,
+  "command": "nc 127.0.0.1 31337",
+  "download": "downloads/dispatch-danish.tar.gz",
+  "flagHash": "0b5cecda43f02fec3f7080810d1c7bfa4e71364219f13929ebf6c807d89f245a"
 }
 ]
