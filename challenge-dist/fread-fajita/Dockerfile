@@ -5,7 +5,7 @@ RUN apt-get update \
  && rm -rf /var/lib/apt/lists/* \
  && useradd --create-home --uid 1000 ctf \
  && ln -s /secrets/flag /flag
-COPY counted-cannelloni /home/ctf/challenge
+COPY fread-fajita /home/ctf/challenge
 RUN chown root:root /home/ctf/challenge && chmod 755 /home/ctf/challenge
 USER ctf
 EXPOSE 31337

@@ -24,7 +24,7 @@ __attribute__((noinline)) static void take_order(void) {
     char card[64];
     unsigned int units = 0;
 
-    puts("Cannelloni counter: each recipe unit is eight bytes.");
+    puts("Fajita counter: each recipe unit is eight bytes.");
     fputs("How many units (1-12)? ", stdout);
     if (scanf("%u", &units) != 1 || units < 1 || units > 12) {
         puts("That order size is not on today's menu.");
@@ -50,6 +50,6 @@ int main(void) {
     setvbuf(stdin, NULL, _IONBF, 0);
     setvbuf(stdout, NULL, _IONBF, 0);
     take_order();
-    puts("Thank you for visiting the cannelloni counter.");
+    puts("Thank you for visiting the fajita counter.");
     return 0;
 }

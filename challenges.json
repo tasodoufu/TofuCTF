@@ -810,12 +810,12 @@
   "flagHash": "0b5cecda43f02fec3f7080810d1c7bfa4e71364219f13929ebf6c807d89f245a"
 },
 {
-  "id": "counted-cannelloni",
+  "id": "fread-fajita",
   "number": 75,
   "date": "2026-12-09",
-  "title": "Counted Cannelloni",
-  "subtitle": "カンネローニの注文票はバイト配列なのに、freadには8バイト単位の個数を渡してしまう。読み込まれる総バイト数を計算し、長すぎるカードで隠しレシピへ戻ろう。",
-  "description": "カンネローニの注文票はバイト配列なのに、freadには8バイト単位の個数を渡してしまう。読み込まれる総バイト数を計算し、長すぎるカードで隠しレシピへ戻ろう。",
+  "title": "Fread Fajita",
+  "subtitle": "ファヒータの注文票はバイト配列なのに、freadには8バイト単位の個数を渡してしまう。読み込まれる総バイト数を計算し、長すぎるカードで隠しレシピへ戻ろう。",
+  "description": "ファヒータの注文票はバイト配列なのに、freadには8バイト単位の個数を渡してしまう。読み込まれる総バイト数を計算し、長すぎるカードで隠しレシピへ戻ろう。",
   "topic": "fread element-count/byte-count confusion / stack buffer overflow / ret2win",
   "level": 3,
   "points": 75,
@@ -824,7 +824,7 @@
   "host": "127.0.0.1",
   "port": 31337,
   "command": "nc 127.0.0.1 31337",
-  "download": "downloads/counted-cannelloni.tar.gz",
-  "flagHash": "c8a7766ba34e6707936fb38beb74edb4a020f0eba30fbcb166f10c50f88d10f2"
+  "download": "downloads/fread-fajita.tar.gz",
+  "flagHash": "8cefbac24c43fbc2e255fa54ec0032dc46b1156df857c6324b7538291041ac29"
 }
 ]
