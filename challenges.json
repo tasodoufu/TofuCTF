@@ -826,5 +826,22 @@
   "command": "nc 127.0.0.1 31337",
   "download": "downloads/fread-fajita.tar.gz",
   "flagHash": "8cefbac24c43fbc2e255fa54ec0032dc46b1156df857c6324b7538291041ac29"
+},
+{
+  "id": "ret-imm-poffertjes",
+  "number": 76,
+  "date": "2026-12-10",
+  "title": "RET-Imm Poffertjes",
+  "description": "ポッフェルチェスの注文票は固定サイズを越えて書き込める。pop rdiの後にret imm16でスタックを16バイト進めるガジェットを使い、スキップされる2ワードを並べて秘密の一皿を呼び出そう。",
+  "topic": "x86 ret-imm16 stack adjustment / ROP gadget side effects / AMD64 stack alignment",
+  "level": 3,
+  "points": 75,
+  "arch": "amd64",
+  "mitigations": "NX / Full RELRO / No PIE / ASLR",
+  "host": "127.0.0.1",
+  "port": 31337,
+  "command": "nc 127.0.0.1 31337",
+  "download": "downloads/ret-imm-poffertjes.tar.gz",
+  "flagHash": "12f5dc38b060568348393df3e3e7052bd5f893b27ccd6d42213b7377e043bb72"
 }
 ]
