@@ -1,5 +1,5 @@
-Truncated Tempura
-=================
+Would-Write Croquette
+=====================
 
 Local amd64 pwn challenge: snprintf returns the length it wanted to write,
 which may be larger than its destination. The service mistakenly reuses that

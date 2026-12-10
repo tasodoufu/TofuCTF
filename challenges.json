@@ -845,10 +845,10 @@
   "flagHash": "12f5dc38b060568348393df3e3e7052bd5f893b27ccd6d42213b7377e043bb72"
 },
   {
-    "id": "truncated-tempura",
+    "id": "would-write-croquette",
     "number": 77,
     "date": "2026-12-11",
-    "title": "Truncated Tempura",
+    "title": "Would-Write Croquette",
     "subtitle": "プレビュー欄は64バイトでsnprintfの出力は切り詰められるが、戻り値は本来必要な長さを返す。その値を次のread長に流用してしまうため、スタック上で隣接する配膳関数ポインタまで上書きし、秘密の一皿を呼び出そう。",
     "description": "プレビュー欄は64バイトでsnprintfの出力は切り詰められるが、戻り値は本来必要な長さを返す。その値を次のread長に流用してしまうため、スタック上で隣接する配膳関数ポインタまで上書きし、秘密の一皿を呼び出そう。",
     "topic": "snprintf would-have-written count / stack-adjacent callback overwrite",
@@ -859,7 +859,7 @@
     "host": "127.0.0.1",
     "port": 31337,
     "command": "nc 127.0.0.1 31337",
-    "download": "downloads/truncated-tempura.tar.gz",
-    "flagHash": "55a8b3969872cf7bc7f3ede299d4a96bb48f8e6d99d2409f5a5058efaccdbd2e"
+    "download": "downloads/would-write-croquette.tar.gz",
+    "flagHash": "9c3468698ce8e52e7014cb47b331d68b10a614d8510d7d5410ba4cb0fb9e24c6"
   }
 ]
