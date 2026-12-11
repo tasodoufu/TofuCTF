@@ -861,5 +861,23 @@
     "command": "nc 127.0.0.1 31337",
     "download": "downloads/would-write-croquette.tar.gz",
     "flagHash": "9c3468698ce8e52e7014cb47b331d68b10a614d8510d7d5410ba4cb0fb9e24c6"
+  },
+  {
+    "id": "plt-popover",
+    "number": 78,
+    "date": "2026-12-12",
+    "title": "PLT Popover",
+    "subtitle": "ポップオーバーの64バイト注文票は、保存された戻り先まで読み込まれる。起動時にグローバル領域へ置かれた本日の特別メニューを、スタック境界を整えたROPでputs@pltへ渡して印刷しよう。",
+    "description": "ポップオーバーの64バイト注文票は、保存された戻り先まで読み込まれる。起動時にグローバル領域へ置かれた本日の特別メニューを、スタック境界を整えたROPでputs@pltへ渡して印刷しよう。",
+    "topic": "ret2plt / ROP argument setup / SysV AMD64 stack alignment",
+    "level": 3,
+    "points": 75,
+    "arch": "amd64",
+    "mitigations": "NX / Full RELRO / No PIE / ASLR",
+    "host": "127.0.0.1",
+    "port": 31337,
+    "command": "nc 127.0.0.1 31337",
+    "download": "downloads/plt-popover.tar.gz",
+    "flagHash": "f783c5aad3e3b18827b6546faa3f7dc9fd566609a8edd4fc36118a659ef4fbf9"
   }
 ]
