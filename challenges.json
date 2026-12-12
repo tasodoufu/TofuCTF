@@ -879,5 +879,23 @@
     "command": "nc 127.0.0.1 31337",
     "download": "downloads/plt-popover.tar.gz",
     "flagHash": "f783c5aad3e3b18827b6546faa3f7dc9fd566609a8edd4fc36118a659ef4fbf9"
+  },
+  {
+    "id": "stage-2-takoyaki",
+    "number": 79,
+    "date": "2026-12-13",
+    "title": "Stage-2 Takoyaki",
+    "subtitle": "たこ焼きカウンターは最初の注文票からROPでreadを呼び、.bssに第2段階を読み込ませる。pop rsp; retでスタックを移し、2段目から隠し配膳関数へ到達しよう。",
+    "description": "たこ焼きカウンターは最初の注文票からROPでreadを呼び、.bssに第2段階を読み込ませる。pop rsp; retでスタックを移し、2段目から隠し配膳関数へ到達しよう。",
+    "topic": "ret2read / staged ROP / BSS stack pivot",
+    "level": 3,
+    "points": 75,
+    "arch": "amd64",
+    "mitigations": "NX / Full RELRO / No PIE",
+    "host": "127.0.0.1",
+    "port": 31337,
+    "command": "nc 127.0.0.1 31337",
+    "download": "downloads/stage-2-takoyaki.tar.gz",
+    "flagHash": "1feb1440320c58b2ecca0cd39a3a6b7fc73b4ba84cec4e5e6f996f28653649db"
   }
 ]
