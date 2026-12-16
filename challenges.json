@@ -913,6 +913,7 @@
     "port": 31337,
     "command": "nc 127.0.0.1 31337",
     "download": "downloads/ub-babka.tar.gz",
-    "flagHash": "39fddbe5df720d08fcf81ad7803bc6bb3db7744de34d5ba4df727ddc8dcf068a"
+    "flagHash": "39fddbe5df720d08fcf81ad7803bc6bb3db7744de34d5ba4df727ddc8dcf068a",
+    "subtitle": "バブカの注文窓口は、符号付き長さに128を足してから正値を検査する。-O2のsigned overflow最適化が検査をすり抜け、8ビットへの切り詰めで127バイトのreadが起きる。戻り先を秘密のキッチンへ向けよう。"
   }
 ]
