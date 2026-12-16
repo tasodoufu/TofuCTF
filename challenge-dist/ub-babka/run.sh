@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 cd "$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)"
-slug=stacked-stracciatella
+slug=ub-babka
 image="tofuctf/$slug:local"
 container="tofuctf-$slug"
 volume="tofuctf-$slug-flag"
@@ -15,7 +15,7 @@ case "${1:-start}" in
     [ "$#" -eq 1 ] || { echo "Usage: $0 [start|stop]" >&2; exit 2; }
     if docker container inspect "$container" >/dev/null 2>&1; then docker rm -f "$container" >/dev/null; fi
     if docker volume inspect "$volume" >/dev/null 2>&1; then docker volume rm "$volume" >/dev/null; fi
-    echo "Stacked Stracciatella stopped."
+    echo "UB Babka stopped."
     exit 0
     ;;
   *) echo "Usage: $0 [start|stop]" >&2; exit 2 ;;
@@ -30,7 +30,7 @@ if docker volume inspect "$volume" >/dev/null 2>&1; then
   echo "Refusing to replace existing volume $volume; run ./run.sh stop first." >&2
   exit 1
 fi
-binary_hash="$(sha256sum ./stacked-stracciatella | awk '{print $1}')"
+binary_hash="$(sha256sum ./ub-babka | awk '{print $1}')"
 flag_hex="$(printf '%s' "TofuCTF-daily-flag-v1|$slug|$binary_hash" | sha256sum | cut -c1-32)"
 flag="TofuCTF{$flag_hex}"
 unset binary_hash flag_hex
@@ -44,4 +44,4 @@ docker run -d --name "$container" --restart unless-stopped \
   --memory 128m --memory-swap 128m --cpus 0.5 --pids-limit 64 --ulimit nofile=128:128 \
   --mount "type=volume,source=$volume,target=/secrets,readonly" \
   -p "127.0.0.1:$port:31337" "$image" >/dev/null
-echo "Stacked Stracciatella is ready: nc 127.0.0.1 $port"
+echo "UB Babka is ready: nc 127.0.0.1 $port"

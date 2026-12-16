@@ -899,20 +899,20 @@
     "flagHash": "1feb1440320c58b2ecca0cd39a3a6b7fc73b4ba84cec4e5e6f996f28653649db"
   },
   {
-    "id": "stacked-stracciatella",
+    "id": "ub-babka",
     "number": 80,
     "date": "2026-12-17",
-    "title": "Stacked Stracciatella",
-    "description": "ストラッチャテッラの注文窓口は40バイトのメモ欄に96バイトを読み込む。保存された戻り先を見つけ、隠しキッチンへ配膳を戻そう。",
-    "topic": "stack buffer overflow / ret2win / AMD64 saved-return-address control",
-    "level": 2,
-    "points": 50,
+    "title": "UB Babka",
+    "description": "バブカの注文窓口は、符号付き長さに128を足してから正値を検査する。-O2のsigned overflow最適化が検査をすり抜け、8ビットへの切り詰めで127バイトのreadが起きる。戻り先を秘密のキッチンへ向けよう。",
+    "topic": "signed-overflow check / compiler optimization / 8-bit length truncation / stack buffer overflow / ret2win",
+    "level": 3,
+    "points": 75,
     "arch": "amd64",
     "mitigations": "NX / Full RELRO / No PIE",
     "host": "127.0.0.1",
     "port": 31337,
     "command": "nc 127.0.0.1 31337",
-    "download": "downloads/stacked-stracciatella.tar.gz",
-    "flagHash": "e4f93f790b0b4db81b502a138ecaf1895184d1f4029ae8cf5e59157a91eda4e6"
+    "download": "downloads/ub-babka.tar.gz",
+    "flagHash": "39fddbe5df720d08fcf81ad7803bc6bb3db7744de34d5ba4df727ddc8dcf068a"
   }
 ]
